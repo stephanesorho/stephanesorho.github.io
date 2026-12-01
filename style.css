@@ -439,3 +439,27 @@ body { font-size: 1rem; }
 #experience .points { font-size: 0.9375rem; line-height: 1.55; }
 #experience .points li { padding: 0.22rem 0; }
 #experience .cta { margin-top: 1.75rem; }
+
+/* ======== Work page: short descriptions, centred previews that fit the screen ======== */
+.project-desc { max-width: 34rem; }
+.project-head { align-items: start; max-width: 72rem; margin-inline: auto; }
+.project .embed {
+  max-width: 72rem;
+  margin-inline: auto;
+  border: 1px solid var(--hair);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(35, 38, 31, .04), 0 12px 32px -12px rgba(35, 38, 31, .18);
+}
+/* The whole preview (bar + page) fits in the window below the menu, on any screen */
+.project .embed-frame {
+  height: calc(100vh - var(--nav-h) - 7rem);
+  height: calc(100svh - var(--nav-h) - 7rem);
+  min-height: 26rem;
+  max-height: 56rem;
+  border: 0;
+}
+@media (max-width: 48rem) {
+  .project .embed { border-radius: 10px; }
+  .project .embed-frame { height: calc(100svh - 12rem); min-height: 22rem; }
+}
