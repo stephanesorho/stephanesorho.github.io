@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Work – Stephane Sorho</title>
+<meta name="description" content="Stephane Sorho, full-stack software developer based in Abidjan, Côte d’Ivoire.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+// Pick the language before first paint: saved choice, else browser language.
+(function () {
+  var l = null;
+  try { l = localStorage.getItem('lang'); } catch (e) {}
+  if (l !== 'fr' && l !== 'en') l = (navigator.language || '').toLowerCase().indexOf('fr') === 0 ? 'fr' : 'en';
+  if (l === 'fr') { document.documentElement.classList.add('fr'); document.documentElement.lang = 'fr'; }
+})();
+</script>
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <div class="nav-inner">
+    <a class="nav-name" href="index.html#home">Stephane Sorho</a>
+    <ul class="nav-links"><li><a href="index.html#home" data-key="home"><span data-l="en">Home</span><span data-l="fr" lang="fr">Accueil</span></a></li><li><a href="index.html#experience" data-key="experience"><span data-l="en">Experience</span><span data-l="fr" lang="fr">Expérience</span></a></li><li><a href="projects.html" data-key="projects" aria-current="page"><span data-l="en">Work</span><span data-l="fr" lang="fr">Réalisations</span></a></li><li><a href="index.html#contact" data-key="contact"><span data-l="en">Contact</span><span data-l="fr" lang="fr">Contact</span></a></li></ul>
+    <div class="lang" role="group" aria-label="Language / Langue">
+      <button type="button" data-set="fr" aria-pressed="false">FR</button><span aria-hidden="true">/</span><button type="button" data-set="en" aria-pressed="true">EN</button>
+    </div>
+  </div>
+</nav><main>
+  <header class="page-head" id="projects-top">
+    <h1><span data-l="en">Work</span><span data-l="fr" lang="fr">Réalisations</span></h1>
+    <ul class="project-index small">
+      <li><a href="https://missionbit.org/get-involved/become-an-instructor/#slider0" target="_blank" rel="noopener"><span data-l="en">Teaching at Mission Bit</span><span data-l="fr" lang="fr">Enseignement à Mission Bit</span></a></li>
+      <li><a href="https://tennis-score-app.onrender.com/" target="_blank" rel="noopener"><span data-l="en">Tennis Scoreboard</span><span data-l="fr" lang="fr">Tableau de score de tennis</span></a></li>
+      <li><a href="https://pittafricans.org/wordpress/" target="_blank" rel="noopener"><span data-l="en">PAAPO Website</span><span data-l="fr" lang="fr">Site de PAAPO</span></a></li>
+    </ul>
+  </header>
+
+  <article class="project" id="teaching">
+    
+    <div class="project-head">
+      <div><h2><span data-l="en">Teaching at Mission Bit</span><span data-l="fr" lang="fr">Enseignement à Mission Bit</span></h2><p class="small muted"><span data-l="en">Web development instructor, June 2024 – June 2026</span><span data-l="fr" lang="fr">Enseignant en développement web, juin 2024 – juin 2026</span></p></div>
+      <ul class="points">
+<li data-l="en">Taught 150+ high school students in San Francisco to build websites and web applications, with Figma prototyping and CodeHS programming</li><li data-l="fr" lang="fr">Enseignement de la création de sites et d’applications web à plus de 150 lycéens de San Francisco, avec le prototypage sur Figma et la programmation sur CodeHS</li>
+<li data-l="en">Mentored students through design, debugging and code review</li><li data-l="fr" lang="fr">Accompagnement des élèves en conception, débogage et revue de code</li>
+<li data-l="en">Co-designed a cross-disciplinary, web-focused curriculum</li><li data-l="fr" lang="fr">Co-conception d’un programme pluridisciplinaire centré sur le web</li>
+<li data-l="en">Featured in Mission Bit’s published instructor testimonial</li><li data-l="fr" lang="fr">Témoignage d’enseignant publié par Mission Bit</li>
+      </ul>
+      <p class="project-links small"><a href="https://missionbit.org/get-involved/become-an-instructor/#slider0" target="_blank" rel="noopener"><span data-l="en">Read the testimonial</span><span data-l="fr" lang="fr">Lire le témoignage</span></a></p>
+    </div>
+    
+    <div class="embed">
+      <div class="embed-bar small"><span class="embed-url">missionbit.org/get-involved/become-an-instructor</span><a href="https://missionbit.org/get-involved/become-an-instructor/#slider0" target="_blank" rel="noopener"><span data-l="en">Open in new tab</span><span data-l="fr" lang="fr">Nouvel onglet</span></a></div>
+      <div class="embed-frame"><iframe src="https://missionbit.org/get-involved/become-an-instructor/#slider0" title="Mission Bit instructor testimonial" loading="lazy"></iframe></div>
+    </div>
+    <p class="embed-note small" data-l="en">If the preview stays blank, this site does not allow being shown inside other pages: use “Open in new tab”.</p><p class="embed-note small" data-l="fr" lang="fr">Si l’aperçu reste vide, ce site n’accepte pas d’être affiché dans une autre page : utilisez « Nouvel onglet ».</p>
+  </article>
+
+  <article class="project" id="tennis-scoreboard">
+    
+    <div class="project-head">
+      <div><h2><span data-l="en">Tennis Scoreboard</span><span data-l="fr" lang="fr">Tableau de score de tennis</span></h2><p class="small muted">React, Node.js, Express, MongoDB, Bootstrap</p></div>
+      <ul class="points">
+<li data-l="en">Responsive web app tracking tennis match scores, with an Express server, multi-page routing and CRUD operations</li><li data-l="fr" lang="fr">Application web responsive qui suit le score des matchs de tennis, avec un serveur Express, un routage sur plusieurs pages et des opérations CRUD</li>
+<li data-l="en">Input validation based on tennis rules, with the design refined through a usability study</li><li data-l="fr" lang="fr">Validation des saisies selon les règles du tennis, et design affiné grâce à une étude d’utilisabilité</li>
+<li data-l="en">Keyboard accessible: every field and button can be reached with Tab and Shift + Tab</li><li data-l="fr" lang="fr">Accessible au clavier : chaque champ et chaque bouton s’atteint avec Tab et Maj + Tab</li>
+      </ul>
+      <p class="project-links small"><a href="https://tennis-score-app.onrender.com/" target="_blank" rel="noopener"><span data-l="en">Live demo</span><span data-l="fr" lang="fr">Démo en ligne</span></a><a href="https://github.com/stephanesorho/tennis-score-app" target="_blank" rel="noopener"><span data-l="en">Source code</span><span data-l="fr" lang="fr">Code source</span></a><a href="https://docs.google.com/document/d/1Af3YKXUsz6LpSJlwvd_rjBlcDIbjodlz/edit?usp=sharing&amp;ouid=111823684851826187074&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener"><span data-l="en">Usability study</span><span data-l="fr" lang="fr">Étude d’utilisabilité</span></a><a href="https://www.youtube.com/watch?v=ssaJ09h6N3c" target="_blank" rel="noopener"><span data-l="en">Project video</span><span data-l="fr" lang="fr">Vidéo du projet</span></a></p>
+    </div>
+    
+    <div class="embed">
+      <div class="embed-bar small"><span class="embed-url">tennis-score-app.onrender.com</span><a href="https://tennis-score-app.onrender.com/" target="_blank" rel="noopener"><span data-l="en">Open in new tab</span><span data-l="fr" lang="fr">Nouvel onglet</span></a></div>
+      <div class="embed-frame"><iframe src="https://tennis-score-app.onrender.com/" title="Tennis Scoreboard" loading="lazy"></iframe></div>
+    </div>
+    <p class="embed-note small" data-l="en">Hosted on a free server that sleeps when unused: the first load can take up to a minute.</p><p class="embed-note small" data-l="fr" lang="fr">Hébergée sur un serveur gratuit qui se met en veille : le premier chargement peut prendre jusqu’à une minute.</p>
+  </article>
+
+  <article class="project" id="paapo">
+    
+    <div class="project-head">
+      <div><h2><span data-l="en">PAAPO Website</span><span data-l="fr" lang="fr">Site de PAAPO</span></h2><p class="small muted">PHP, SQL, phpMyAdmin, cPanel</p></div>
+      <ul class="points">
+<li data-l="en">Maintained a PHP/SQL website, updating content through the database and the server’s file manager</li><li data-l="fr" lang="fr">Maintenance d’un site PHP/SQL, avec mise à jour du contenu via la base de données et le gestionnaire de fichiers du serveur</li>
+      </ul>
+      <p class="project-links small"><a href="https://pittafricans.org/wordpress/" target="_blank" rel="noopener"><span data-l="en">Visit the website</span><span data-l="fr" lang="fr">Voir le site</span></a></p>
+    </div>
+    
+    <div class="embed">
+      <div class="embed-bar small"><span class="embed-url">pittafricans.org/wordpress</span><a href="https://pittafricans.org/wordpress/" target="_blank" rel="noopener"><span data-l="en">Open in new tab</span><span data-l="fr" lang="fr">Nouvel onglet</span></a></div>
+      <div class="embed-frame"><iframe src="https://pittafricans.org/wordpress/" title="PAAPO website" loading="lazy"></iframe></div>
+    </div>
+    <p class="embed-note small" data-l="en">If the preview stays blank, this site does not allow being shown inside other pages: use “Open in new tab”.</p><p class="embed-note small" data-l="fr" lang="fr">Si l’aperçu reste vide, ce site n’accepte pas d’être affiché dans une autre page : utilisez « Nouvel onglet ».</p>
+  </article></main><footer class="footer small"><span>© 2026</span><span>Abidjan, Côte d’Ivoire</span></footer>
+<script>
+(function () {
+  var root = document.documentElement;
+  var buttons = document.querySelectorAll('.lang button');
+  function apply(l) {
+    root.classList.toggle('fr', l === 'fr');
+    root.lang = l;
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.set === l)); });
+  }
+  apply(root.classList.contains('fr') ? 'fr' : 'en');
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      apply(b.dataset.set);
+      try { localStorage.setItem('lang', b.dataset.set); } catch (e) {}
+    });
+  });
+})();
+</script></body></html>
