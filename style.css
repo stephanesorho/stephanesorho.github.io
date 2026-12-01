@@ -441,7 +441,7 @@ body { font-size: 1rem; }
 #experience .cta { margin-top: 1.75rem; }
 
 /* ======== Work page: short descriptions, centred previews that fit the screen ======== */
-.project-desc { max-width: 34rem; }
+.project-desc { max-width: 34rem; color: #4a4f45; }
 .project-head { align-items: start; max-width: 72rem; margin-inline: auto; }
 .project .embed {
   max-width: 72rem;
