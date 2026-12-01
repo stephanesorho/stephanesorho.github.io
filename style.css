@@ -463,3 +463,33 @@ body { font-size: 1rem; }
   .project .embed { border-radius: 10px; }
   .project .embed-frame { height: calc(100svh - 12rem); min-height: 22rem; }
 }
+
+/* ======== Menu bar: LinkedIn banner as background, text on frosted pills ======== */
+.nav {
+  background: var(--paper) url("banner-800.webp") center 42% / cover no-repeat;
+  box-shadow: 0 1px 0 rgba(35, 38, 31, .08);
+}
+@media (min-width: 48.01rem) {
+  .nav { background-image: url("banner.webp"); }
+}
+.nav-name, .nav-links, .lang {
+  background: rgba(255, 255, 255, .8);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border-radius: 999px;
+  box-shadow: 0 1px 6px rgba(35, 38, 31, .12);
+}
+.nav-name { padding: .3rem .95rem; color: var(--ink); }
+.nav-links { padding: .3rem 1.1rem; }
+.lang { padding: .2rem .7rem; }
+.nav-links a { color: #5f655a; }               /* darker than before: readable on the pill */
+.nav-links a:hover { color: var(--ink); }
+.lang button { color: #5f655a; }
+.lang button[aria-pressed="true"] { color: var(--ink); font-weight: 500; }
+.lang span { color: #b8bdb2; }
+@media (max-width: 48rem) {
+  .nav-links { width: auto; padding: .3rem .9rem; gap: .2rem 1.1rem; }
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .nav-name, .nav-links, .lang { background: rgba(255, 255, 255, .9); }
+}
