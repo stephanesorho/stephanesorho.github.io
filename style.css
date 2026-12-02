@@ -464,32 +464,58 @@ body { font-size: 1rem; }
   .project .embed-frame { height: calc(100svh - 12rem); min-height: 22rem; }
 }
 
-/* ======== Menu bar: LinkedIn banner as background, text on frosted pills ======== */
+/* ======== Forest theme: deep green menu, soft green hero, green accents ======== */
+:root {
+  --paper: #fbfcf8; --mist: #edf4ec; --hair: #d6e4d3; --ink: #1d2b20;
+  --muted: #5d7462; --sage: #9cc3a0; --forest: #1f6b45; --leaf: #2e8b57;
+}
+body { background: var(--paper); }
+/* Menu bar: CC0 panorama of green hills (wordpress.org/photos), horizon in the middle */
 .nav {
-  background: var(--paper) url("banner-800.webp") center 42% / cover no-repeat;
-  box-shadow: 0 1px 0 rgba(35, 38, 31, .08);
+  background: var(--forest) url("nav-hills-800.webp") center 50% / cover no-repeat;
+  box-shadow: 0 1px 0 rgba(29, 43, 32, .12);
 }
-@media (min-width: 48.01rem) {
-  .nav { background-image: url("banner.webp"); }
-}
+@media (min-width: 48.01rem) { .nav { background-image: url("nav-hills.webp"); } }
 .nav-name, .nav-links, .lang {
-  background: rgba(255, 255, 255, .8);
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
+  background: rgba(31, 107, 69, .84);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
   border-radius: 999px;
-  box-shadow: 0 1px 6px rgba(35, 38, 31, .12);
+  box-shadow: 0 1px 6px rgba(13, 40, 24, .25);
 }
-.nav-name { padding: .3rem .95rem; color: var(--ink); }
+.nav-name { padding: .3rem .95rem; }
 .nav-links { padding: .3rem 1.1rem; }
 .lang { padding: .2rem .7rem; }
-.nav-links a { color: #5f655a; }               /* darker than before: readable on the pill */
-.nav-links a:hover { color: var(--ink); }
-.lang button { color: #5f655a; }
-.lang button[aria-pressed="true"] { color: var(--ink); font-weight: 500; }
-.lang span { color: #b8bdb2; }
-@media (max-width: 48rem) {
-  .nav-links { width: auto; padding: .3rem .9rem; gap: .2rem 1.1rem; }
-}
-@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  .nav-name, .nav-links, .lang { background: rgba(255, 255, 255, .9); }
-}
+@media (max-width: 48rem) { .nav-links { width: auto; padding: .3rem .9rem; gap: .2rem 1.1rem; } }
+.nav-name, .nav-name:hover { color: #fff; }
+.nav-links a, .lang button { color: rgba(255, 255, 255, .72); }
+.nav-links a:hover, .lang button:hover { color: #fff; }
+.nav-links a[aria-current="page"], .nav-links a.is-active, .lang button[aria-pressed="true"] { color: #fff; }
+.lang span { color: rgba(255, 255, 255, .4); }
+:focus-visible { outline-color: var(--leaf); }
+.nav :focus-visible { outline-color: #fff; }
+
+/* Home: soft green band behind the introduction */
+.hero { position: relative; isolation: isolate; }
+.hero::before { content: ""; position: absolute; inset: 0 calc(-1 * var(--gutter)) 2rem; background: var(--mist); z-index: -1; }
+.hero h1 span:first-child { color: var(--forest); }
+.hero-role { color: var(--leaf); }
+.hero-photo { box-shadow: 14px 14px 0 var(--sage); }
+@media (max-width: 48rem) { .hero-photo { box-shadow: 10px 10px 0 var(--sage); } }
+
+/* Sections and lists */
+.chapter > summary h2 { color: var(--forest); }
+.chapter > summary:hover h2 { color: var(--leaf); }
+.sign::before, .sign::after { background: var(--leaf); }
+.role h3, .school h3 { color: var(--forest); }
+.points li::before { content: "▸ "; color: var(--leaf); }
+main p:not(.small) a, .points a, .role-where a, .contact-rows a { text-decoration-color: var(--leaf); text-decoration-thickness: 2px; }
+.cta a, .hero-contact a, .project-links a, .project-index a { color: var(--forest); }
+a:hover { color: var(--leaf); }
+
+/* Work page */
+.page-head h1 { color: var(--forest); }
+.project-head h2 { color: var(--forest); }
+.project .embed { border-color: var(--hair); }
+.embed { background: var(--mist); }
+::selection { background: var(--sage); color: var(--ink); }
