@@ -658,3 +658,6 @@ body, .hero-summary, .project-desc, .points, .skills dd, .school p, .step-text, 
   .chapter > summary h2 { font-size: 2rem; }
   .project-head h2 { font-size: 1.7rem; }
 }
+
+/* Four design steps */
+.steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
