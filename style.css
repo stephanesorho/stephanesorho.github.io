@@ -470,23 +470,8 @@ body { font-size: 1rem; }
   --muted: #5d7462; --sage: #9cc3a0; --forest: #1f6b45; --leaf: #2e8b57;
 }
 body { background: var(--paper); }
-/* Menu bar: CC0 panorama of green hills (wordpress.org/photos), horizon in the middle */
-.nav {
-  background: var(--forest) url("nav-hills-800.webp") center 50% / cover no-repeat;
-  box-shadow: 0 1px 0 rgba(29, 43, 32, .12);
-}
-@media (min-width: 48.01rem) { .nav { background-image: url("nav-hills.webp"); } }
-.nav-name, .nav-links, .lang {
-  background: rgba(31, 107, 69, .84);
-  -webkit-backdrop-filter: blur(6px);
-  backdrop-filter: blur(6px);
-  border-radius: 999px;
-  box-shadow: 0 1px 6px rgba(13, 40, 24, .25);
-}
-.nav-name { padding: .3rem .95rem; }
-.nav-links { padding: .3rem 1.1rem; }
-.lang { padding: .2rem .7rem; }
-@media (max-width: 48rem) { .nav-links { width: auto; padding: .3rem .9rem; gap: .2rem 1.1rem; } }
+/* Menu bar: plain olive green */
+.nav { background: var(--olive); box-shadow: 0 1px 0 rgba(29, 43, 32, .15); }
 .nav-name, .nav-name:hover { color: #fff; }
 .nav-links a, .lang button { color: rgba(255, 255, 255, .72); }
 .nav-links a:hover, .lang button:hover { color: #fff; }
@@ -519,3 +504,138 @@ a:hover { color: var(--leaf); }
 .project .embed { border-color: var(--hair); }
 .embed { background: var(--mist); }
 ::selection { background: var(--sage); color: var(--ink); }
+
+
+/* ======== Helvetica, olive menu, one-line name, design steps (2026-12) ======== */
+:root {
+  --olive: #556b2f;
+  --helvetica: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
+  --sans: var(--helvetica);
+  --serif: var(--helvetica);
+}
+body { font-family: var(--helvetica); font-size: 1rem; line-height: 1.6; font-weight: 400; }
+
+/* Small labels: medium weight, wide tracking */
+.small { font-family: var(--helvetica); font-weight: 500; font-size: .72rem; letter-spacing: .1em; }
+
+/* Menu */
+.nav-name { font-family: var(--helvetica); font-weight: 700; font-size: 1.05rem; letter-spacing: -0.01em; }
+.nav-links a { font-family: var(--helvetica); font-weight: 500; font-size: .95rem; letter-spacing: 0; }
+.nav-links a[aria-current="page"], .nav-links a.is-active { font-style: normal; font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .45em; }
+.lang button { font-family: var(--helvetica); font-weight: 500; }
+.lang button[aria-pressed="true"] { font-weight: 700; }
+
+/* Home header: first and last name on one line when they fit, never touching when stacked */
+.hero h1 {
+  font-family: var(--helvetica); font-weight: 700; letter-spacing: -0.035em;
+  font-size: clamp(2.5rem, 5.2vw, 4.75rem); line-height: 1.05;
+  display: flex; flex-wrap: wrap; column-gap: .25em; row-gap: .12em; margin-top: 0;
+}
+.hero h1 span { display: inline-block; }
+.hero-role { font-weight: 500; letter-spacing: .14em; margin-top: 0; }
+.hero-summary { font-size: 1.05rem; font-weight: 400; line-height: 1.65; }
+.hero-contact a { font-weight: 700; }
+
+/* Sections */
+.chapter > summary h2 { font-family: var(--helvetica); font-weight: 300; font-size: clamp(1.6rem, 2.8vw, 2.3rem); letter-spacing: -0.025em; }
+.chapter > summary:hover h2, .chapter[open] > summary h2 { letter-spacing: -0.01em; }
+.role h3 { font-family: var(--helvetica); font-weight: 700; font-size: 1.1rem; letter-spacing: -0.01em; }
+.role-where { font-weight: 400; font-style: italic; }
+.points { font-size: .95rem; }
+.skills dd { font-weight: 400; }
+.school h3 { font-family: var(--helvetica); font-weight: 700; }
+.contact-big { font-family: var(--helvetica); font-weight: 300; letter-spacing: -0.02em; }
+
+/* Work page */
+.page-head h1 { font-family: var(--helvetica); font-weight: 700; letter-spacing: -0.04em; }
+.project-head h2 { font-family: var(--helvetica); font-weight: 700; letter-spacing: -0.025em; }
+.project-desc { font-size: 1rem; }
+
+@font-face { font-family: "Ride the Fader"; src: url("fonts/ride.woff2") format("woff2"); font-display: swap; }
+.steps {
+  list-style: none; margin: 0 auto clamp(2rem, 4vw, 3rem); padding: 0; max-width: 72rem;
+  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem;
+}
+.step { display: flex; flex-direction: column; gap: .6rem; min-width: 0; }
+.step-num { margin: 0; color: var(--forest); font-weight: 700; }
+.step-visual {
+  display: block; height: 9.5rem; border-radius: 10px; overflow: hidden;
+  background: var(--mist); border: 1px solid var(--hair); margin: 0;
+}
+.step-text { margin: 0; font-size: .86rem; line-height: 1.5; color: #4a4f45; }
+.specimen { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .5rem; background: #000; border-color: #000; }
+.specimen .ride { font-family: "Ride the Fader", monospace; font-size: 2.4rem; color: #E5F367; letter-spacing: .04em; }
+.specimen .arial { font: 700 .8rem/1 Arial, Helvetica, sans-serif; color: #fff; letter-spacing: .02em; }
+.swatches { display: flex; }
+.swatches i { flex: 1; display: flex; align-items: flex-end; justify-content: center; padding-bottom: .5rem; }
+.swatches b { font: 700 .55rem/1 var(--helvetica); letter-spacing: .02em; color: rgba(0,0,0,.6); writing-mode: vertical-rl; transform: rotate(180deg); }
+.swatches i:nth-child(n+4) b { color: rgba(255,255,255,.8); }
+.shot img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; transition: transform .3s ease; }
+.shot:hover img { transform: scale(1.03); }
+.pair { display: grid; grid-template-columns: 1.55fr 1fr; gap: 4px; background: var(--hair); }
+.pair a { display: block; min-width: 0; overflow: hidden; }
+.tech { list-style: none; padding: .9rem 1rem; display: flex; flex-direction: column; justify-content: center; gap: .45rem; color: var(--forest); font-weight: 700; }
+.tech li::before { content: "▸ "; color: var(--leaf); }
+@media (max-width: 64rem) {
+  /* Tablets and phones: steps scroll sideways, one card and a half visible */
+  .steps { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .5rem; -webkit-overflow-scrolling: touch; }
+  .step { flex: 0 0 min(16rem, 72vw); scroll-snap-align: start; }
+}
+.testimonial-shot { display: block; max-width: 72rem; margin: 0 auto; border-radius: 14px; overflow: hidden; border: 1px solid var(--hair); box-shadow: 0 12px 32px -14px rgba(35, 38, 31, .35); }
+.testimonial-shot img { width: 100%; height: auto; display: block; }
+
+/* Small screens: centre the name and the photo */
+@media (max-width: 48rem) {
+  .hero { justify-items: center; text-align: center; }
+  .hero .hero-photo { margin: 0 auto; }
+  .hero-text { align-items: center; }
+  .hero h1 { justify-content: center; font-size: clamp(2.2rem, 10.5vw, 3rem); }
+  .hero-summary { text-align: left; }
+  .hero-contact { justify-content: center; }
+  .chapter > summary h2 { font-size: 1.6rem; }
+}
+
+/* ======== Vintage green, light and airy titles (2026-12) ======== */
+:root {
+  --paper: #f7f4ec;      /* cream, like an old magazine page */
+  --mist: #e9ebdf;       /* pale celadon */
+  --hair: #d9dccd;
+  --ink: #24302a;
+  --muted: #6f776a;
+  --sage: #c4cbb3;
+  --forest: #3d5a47;     /* faded bottle green */
+  --leaf: #7d8f6c;       /* dusty sage */
+  --olive: #3d5a47;
+  --display: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+::selection { background: var(--sage); color: var(--ink); }
+.nav { background: var(--forest); }
+.nav-name { font-family: var(--display); font-weight: 400; letter-spacing: .12em; text-transform: uppercase; font-size: .92rem; }
+.nav-links a { font-weight: 400; letter-spacing: .02em; color: rgba(247, 244, 236, .75); }
+.nav-links a[aria-current="page"], .nav-links a.is-active { font-weight: 500; color: #f7f4ec; text-decoration-thickness: 1px; }
+
+/* Display titles: thin, spaced, lots of air */
+.hero h1 {
+  font-family: var(--display); font-weight: 200; letter-spacing: -0.01em;
+  font-size: clamp(2.6rem, 5.6vw, 5.2rem); line-height: 1.08; column-gap: .3em;
+}
+.hero h1 span:first-child { color: var(--forest); }
+.hero h1 span:last-child { color: var(--forest); }
+.hero-role { color: var(--leaf); letter-spacing: .22em; font-weight: 400; }
+.hero-photo { box-shadow: 14px 14px 0 var(--sage); }
+.chapter > summary h2, .page-head h1 { font-family: var(--display); font-weight: 200; letter-spacing: .01em; color: var(--forest); }
+.chapter > summary:hover h2, .chapter[open] > summary h2 { letter-spacing: .03em; }
+.page-head h1 { font-size: clamp(2.6rem, 5vw, 4rem); }
+.project-head h2 { font-family: var(--display); font-weight: 300; letter-spacing: 0; color: var(--forest); }
+.role h3, .school h3 { font-family: var(--display); font-weight: 400; letter-spacing: .01em; color: var(--forest); }
+.contact-big { font-family: var(--display); font-weight: 200; letter-spacing: .01em; }
+.hero-contact a, .step-num { font-weight: 500; }
+.tech { font-weight: 500; }
+.points li::before, .tech li::before { color: var(--leaf); }
+.chapter > summary { padding-top: clamp(1.4rem, 2.6vw, 2rem); padding-bottom: clamp(1.4rem, 2.6vw, 2rem); }
+
+/* Body text: slightly thinner, soft greyish black */
+:root { --ink: #3b3e3a; }
+body, .hero-summary, .project-desc, .points, .skills dd, .school p, .step-text, .contact-rows dd { font-family: var(--display); font-weight: 300; color: var(--ink); }
+.step-text { color: #555a53; }
+.role-where { font-family: var(--display); font-weight: 300; }
