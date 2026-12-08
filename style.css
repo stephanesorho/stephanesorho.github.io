@@ -703,10 +703,10 @@ body { font-size: 1.06rem; line-height: 1.65; }
 
 /* ======== Layout C: light top bar, round photo on the left, index-style rows ======== */
 /* Top bar: ashy grey-green band, off-white text */
-.nav { background: var(--forest); box-shadow: none; border-bottom: 0;
+.nav { background: #5c645f; box-shadow: none; border-bottom: 0;
   -webkit-backdrop-filter: none; backdrop-filter: none; }
 .nav-inner { max-width: 72rem; margin: 0 auto; }
-.nav-name, .nav-name:hover { color: var(--paper); font-family: var(--display); font-weight: 600; font-size: 1.05rem; letter-spacing: -0.01em; text-transform: none; }
+.nav-name, .nav-name:hover { color: var(--paper); font-family: var(--display); font-weight: 200; font-size: 1.1rem; letter-spacing: 0.02em; text-transform: none; }
 .nav-links a, .lang button { color: rgba(239, 240, 238, .72); }
 .nav-links a:hover, .lang button:hover { color: var(--paper); }
 .nav-links a[aria-current="page"], .nav-links a.is-active, .lang button[aria-pressed="true"] { color: var(--paper); text-decoration-color: var(--paper); }
@@ -772,3 +772,12 @@ main { max-width: 72rem; margin: 0 auto; }
   .page-head { padding-bottom: .75rem; }
   .page-head + .project { padding-top: 1.25rem; }
 }
+
+/* Headings one step thinner */
+.hero h1 { font-weight: 200; }
+.page-head h1, .chapter > summary h2, .project-head h2, .role h3 { font-weight: 400; }
+.school h3 { font-weight: 300; }
+
+/* Menu text one step thinner */
+.nav-links a, .lang button { font-weight: 400; }
+.nav-links a[aria-current="page"], .nav-links a.is-active, .lang button[aria-pressed="true"] { font-weight: 600; }
