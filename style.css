@@ -741,7 +741,7 @@ main { max-width: 72rem; margin: 0 auto; }
 .school + .school { margin-top: 0; }
 
 /* Work page */
-.page-head h1 { font-size: clamp(2.2rem, 4vw, 3.2rem); margin-bottom: 1.5rem; }
+.page-head h1 { font-size: clamp(2.2rem, 4vw, 3.2rem); margin-bottom: 0; }
 .project { border-top: 1px solid var(--hair); }
 
 /* Phones */
@@ -766,3 +766,9 @@ main { max-width: 72rem; margin: 0 auto; }
 .diagram img { padding: .2rem; object-fit: cover; object-position: center; }
 .code { font-size: .7rem; line-height: 1.42; padding: .75rem .9rem; }
 .diagram img { object-fit: contain; padding: .35rem; }
+
+/* Phones: less space between the Work title and the first project */
+@media (max-width: 48rem) {
+  .page-head { padding-bottom: .75rem; }
+  .page-head + .project { padding-top: 1.25rem; }
+}
