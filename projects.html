@@ -83,24 +83,14 @@
       <p class="project-desc" data-l="en">A system that helps a building manager follow tenants’ repair requests: their priority, their progress and the contractor in charge. I designed its database three ways: relational (SQLite), document (MongoDB) and in-memory (Redis).</p><p class="project-desc" data-l="fr" lang="fr">Un système qui aide un gestionnaire d’immeuble à suivre les demandes de réparation des locataires : leur priorité, leur avancement et le prestataire chargé des travaux. J’ai conçu sa base de données de trois façons : relationnelle (SQLite), orientée documents (MongoDB) et en mémoire (Redis).</p>
       <p class="project-links small"><a href="https://apartment-maintenance-ezvj.onrender.com/" target="_blank" rel="noopener"><span data-l="en">Live site</span><span data-l="fr" lang="fr">Site live</span></a><a href="https://github.com/stephanesorho/PAptMaintenance" target="_blank" rel="noopener"><span data-l="en">Source code</span><span data-l="fr" lang="fr">Code source</span></a></p>
     </div>
-    <ol class="steps" aria-label="Design process">
+    <ol class="steps two" aria-label="Design process">
       <li class="step">
-        <p class="step-num small">01 · <span data-l="en">Requirements</span><span data-l="fr" lang="fr">Besoins</span></p>
-        <ul class="step-visual rules small">
-          <li><span data-l="en">A tenant can place several requests</span><span data-l="fr" lang="fr">Un locataire peut faire plusieurs demandes</span></li>
-          <li><span data-l="en">Priority: low · medium · high</span><span data-l="fr" lang="fr">Priorité : basse · moyenne · haute</span></li>
-          <li><span data-l="en">Status: pending → completed</span><span data-l="fr" lang="fr">Statut : en attente → terminé</span></li>
-          <li><span data-l="en">At most one contractor per repair</span><span data-l="fr" lang="fr">Au plus un prestataire par réparation</span></li>
-        </ul>
-        <p class="step-text"><span data-l="en">What the building manager needs to track, written down before any code.</span><span data-l="fr" lang="fr">Ce que le gestionnaire doit suivre, écrit avant tout code.</span></p>
-      </li>
-      <li class="step">
-        <p class="step-num small">02 · <span data-l="en">Data model</span><span data-l="fr" lang="fr">Modèle de données</span></p>
+        <p class="step-num small">01 · <span data-l="en">Data model</span><span data-l="fr" lang="fr">Modèle de données</span></p>
         <a class="step-visual shot diagram" href="img/apartment-uml-erd.webp" target="_blank" rel="noopener"><img src="img/apartment-erd.webp" alt="Diagram of the data: tenants, requests and repairs" width="815" height="322" loading="lazy"></a>
         <p class="step-text"><span data-l="en">A diagram of the data: each request links one tenant to one repair.</span><span data-l="fr" lang="fr">Un schéma des données : chaque demande relie un locataire à une réparation.</span></p>
       </li>
       <li class="step">
-        <p class="step-num small">03 · <span data-l="en">Database</span><span data-l="fr" lang="fr">Base de données</span></p>
+        <p class="step-num small">02 · <span data-l="en">Database</span><span data-l="fr" lang="fr">Base de données</span></p>
         <pre class="step-visual code" aria-hidden="true">{
   "name": "Gina Orp",
   "apt_number": 267,
@@ -109,12 +99,7 @@
     "priority": "low",
     "status": "Pending" }
 }</pre>
-        <p class="step-text"><span data-l="en">Each tenant is saved in MongoDB as one document, with their request inside it.</span><span data-l="fr" lang="fr">Chaque locataire est enregistré dans MongoDB en un seul document, avec sa demande.</span></p>
-      </li>
-      <li class="step">
-        <p class="step-num small">04 · <span data-l="en">Final app</span><span data-l="fr" lang="fr">Application finale</span></p>
-        <a class="step-visual shot" href="img/apartment-final.webp" target="_blank" rel="noopener"><img src="img/apartment-final.webp" alt="List of maintenance requests in the app" width="900" height="596" loading="lazy"></a>
-        <p class="step-text"><span data-l="en">Add, edit and delete tenants and requests. Request titles are kept in Redis so the list loads fast.</span><span data-l="fr" lang="fr">On ajoute, modifie et supprime locataires et demandes. Les titres sont gardés dans Redis pour un affichage rapide.</span></p>
+        <p class="step-text"><span data-l="en">Each tenant is saved in MongoDB as one document, with their request inside it. Request titles are kept in Redis so the list loads fast.</span><span data-l="fr" lang="fr">Chaque locataire est enregistré dans MongoDB en un seul document, avec sa demande. Les titres sont gardés dans Redis pour un affichage rapide.</span></p>
       </li>
     </ol>
 
