@@ -36,19 +36,13 @@
 </nav><main>
   <header class="page-head" id="projects-top">
     <h1><span data-l="en">Work</span><span data-l="fr" lang="fr">Réalisations</span></h1>
-    <ul class="index">
-      <li><a href="#tennis-scoreboard"><span class="index-type"><span data-l="en">Web app</span><span data-l="fr" lang="fr">Application web</span></span><span class="index-name"><span data-l="en">Tennis Scoreboard</span><span data-l="fr" lang="fr">Tableau de score de tennis</span></span><span class="index-arrow" aria-hidden="true">→</span></a></li>
-      <li><a href="#apartment"><span class="index-type"><span data-l="en">Database</span><span data-l="fr" lang="fr">Base de données</span></span><span class="index-name"><span data-l="en">Apartment Maintenance System</span><span data-l="fr" lang="fr">Système de maintenance d’appartements</span></span><span class="index-arrow" aria-hidden="true">→</span></a></li>
-      <li><a href="#paapo"><span class="index-type"><span data-l="en">Website</span><span data-l="fr" lang="fr">Site web</span></span><span class="index-name"><span data-l="en">PAAPO Website</span><span data-l="fr" lang="fr">Site de PAAPO</span></span><span class="index-arrow" aria-hidden="true">→</span></a></li>
-      <li><a href="#teaching"><span class="index-type"><span data-l="en">Teaching</span><span data-l="fr" lang="fr">Enseignement</span></span><span class="index-name"><span data-l="en">Teaching at Mission Bit</span><span data-l="fr" lang="fr">Enseignement à Mission Bit</span></span><span class="index-arrow" aria-hidden="true">→</span></a></li>
-    </ul>
   </header>
 
   <article class="project" id="tennis-scoreboard">
     <div class="project-head">
       <div><h2><span data-l="en">Tennis Scoreboard</span><span data-l="fr" lang="fr">Tableau de score de tennis</span></h2></div>
       <p class="project-desc" data-l="en">An app to keep the score of a tennis match point by point, on a phone or a computer. Tap the player who won the point, and it counts games, sets and tiebreaks. Made a mistake? Simply undo the last point in one tap.</p><p class="project-desc" data-l="fr" lang="fr">Une application pour suivre le score d’un match de tennis point par point, sur téléphone ou ordinateur. On touche le joueur qui gagne le point, et elle compte les jeux, les sets et les tie-breaks. Une erreur ? Il suffit d’annuler le dernier point d’un seul geste.</p>
-      <p class="project-links small"><a href="https://tennis-score-app.onrender.com/" target="_blank" rel="noopener"><span data-l="en">Live demo</span><span data-l="fr" lang="fr">Démo en ligne</span></a><a href="https://github.com/stephanesorho/tennis-score-app" target="_blank" rel="noopener"><span data-l="en">Source code</span><span data-l="fr" lang="fr">Code source</span></a></p>
+      <p class="project-links small"><a href="https://tennis-score-app.onrender.com/" target="_blank" rel="noopener"><span data-l="en">Live site</span><span data-l="fr" lang="fr">Site live</span></a><a href="https://github.com/stephanesorho/tennis-score-app" target="_blank" rel="noopener"><span data-l="en">Source code</span><span data-l="fr" lang="fr">Code source</span></a></p>
     </div>
 
     <ol class="steps" aria-label="Design process">
@@ -87,9 +81,9 @@
     <div class="project-head">
       <div><h2><span data-l="en">Apartment Maintenance System</span><span data-l="fr" lang="fr">Système de maintenance d’appartements</span></h2></div>
       <p class="project-desc" data-l="en">A system that helps a building manager follow tenants’ repair requests: their priority, their progress and the contractor in charge. I designed its database three ways: relational (SQLite), document (MongoDB) and in-memory (Redis).</p><p class="project-desc" data-l="fr" lang="fr">Un système qui aide un gestionnaire d’immeuble à suivre les demandes de réparation des locataires : leur priorité, leur avancement et le prestataire chargé des travaux. J’ai conçu sa base de données de trois façons : relationnelle (SQLite), orientée documents (MongoDB) et en mémoire (Redis).</p>
-      <p class="project-links small"><a href="https://apartment-maintenance-ezvj.onrender.com/" target="_blank" rel="noopener"><span data-l="en">Live demo</span><span data-l="fr" lang="fr">Démo en ligne</span></a><a href="https://github.com/stephanesorho/PAptMaintenance" target="_blank" rel="noopener"><span data-l="en">Source code</span><span data-l="fr" lang="fr">Code source</span></a><a href="https://github.com/stephanesorho/P1AptMaintenance_nodeExpressSqliteEJS" target="_blank" rel="noopener"><span data-l="en">SQLite version</span><span data-l="fr" lang="fr">Version SQLite</span></a><a href="https://github.com/stephanesorho/P1AptMaintenance_nodeExpressSqliteEJS/blob/main/Project%201_%20Apartment%20Maintenance%20Database%20System.pdf" target="_blank" rel="noopener"><span data-l="en">Design report (PDF)</span><span data-l="fr" lang="fr">Rapport de conception (PDF)</span></a></p>
+      <p class="project-links small"><a href="https://apartment-maintenance-ezvj.onrender.com/" target="_blank" rel="noopener"><span data-l="en">Live site</span><span data-l="fr" lang="fr">Site live</span></a><a href="https://github.com/stephanesorho/PAptMaintenance" target="_blank" rel="noopener"><span data-l="en">Source code</span><span data-l="fr" lang="fr">Code source</span></a></p>
     </div>
-    <ol class="steps" aria-label="Database design">
+    <ol class="steps" aria-label="Design process">
       <li class="step">
         <p class="step-num small">01 · <span data-l="en">Requirements</span><span data-l="fr" lang="fr">Besoins</span></p>
         <ul class="step-visual rules small">
@@ -98,15 +92,15 @@
           <li><span data-l="en">Status: pending → completed</span><span data-l="fr" lang="fr">Statut : en attente → terminé</span></li>
           <li><span data-l="en">At most one contractor per repair</span><span data-l="fr" lang="fr">Au plus un prestataire par réparation</span></li>
         </ul>
-        <p class="step-text"><span data-l="en">The rules a building manager needs, written before any code.</span><span data-l="fr" lang="fr">Les règles dont le gestionnaire a besoin, écrites avant tout code.</span></p>
+        <p class="step-text"><span data-l="en">What the building manager needs to track, written down before any code.</span><span data-l="fr" lang="fr">Ce que le gestionnaire doit suivre, écrit avant tout code.</span></p>
       </li>
       <li class="step">
         <p class="step-num small">02 · <span data-l="en">Data model</span><span data-l="fr" lang="fr">Modèle de données</span></p>
-        <a class="step-visual shot diagram" href="img/apartment-uml-erd.webp" target="_blank" rel="noopener"><img src="img/apartment-erd.webp" alt="Entity-relationship diagram: Request and Maintenance tables" width="815" height="322" loading="lazy"></a>
-        <p class="step-text"><span data-l="en">UML and ER diagrams: a Request table breaks the many-to-many link between tenants and repairs.</span><span data-l="fr" lang="fr">Diagrammes UML et entité-association : une table Request remplace le lien plusieurs-à-plusieurs entre locataires et réparations.</span></p>
+        <a class="step-visual shot diagram" href="img/apartment-uml-erd.webp" target="_blank" rel="noopener"><img src="img/apartment-erd.webp" alt="Diagram of the data: tenants, requests and repairs" width="815" height="322" loading="lazy"></a>
+        <p class="step-text"><span data-l="en">A diagram of the data: each request links one tenant to one repair.</span><span data-l="fr" lang="fr">Un schéma des données : chaque demande relie un locataire à une réparation.</span></p>
       </li>
       <li class="step">
-        <p class="step-num small">03 · MongoDB</p>
+        <p class="step-num small">03 · <span data-l="en">Database</span><span data-l="fr" lang="fr">Base de données</span></p>
         <pre class="step-visual code" aria-hidden="true">{
   "name": "Gina Orp",
   "apt_number": 267,
@@ -115,18 +109,19 @@
     "priority": "low",
     "status": "Pending" }
 }</pre>
-        <p class="step-text"><span data-l="en">The same data as one document per tenant, with queries such as “rank contractors by labour cost”.</span><span data-l="fr" lang="fr">Les mêmes données en un document par locataire, avec des requêtes comme « classer les prestataires par coût ».</span></p>
+        <p class="step-text"><span data-l="en">Each tenant is saved in MongoDB as one document, with their request inside it.</span><span data-l="fr" lang="fr">Chaque locataire est enregistré dans MongoDB en un seul document, avec sa demande.</span></p>
       </li>
       <li class="step">
-        <p class="step-num small">04 · Redis</p>
-        <pre class="step-visual code" aria-hidden="true">HSET request
-  "request:1"  "Broken AC"
-  "request:2"  "fix faucet"
-
-"user:3" → name, apt, email</pre>
-        <p class="step-text"><span data-l="en">Requests kept in memory as a hash, for instant lookups next to MongoDB.</span><span data-l="fr" lang="fr">Les demandes gardées en mémoire dans un hash, pour des lectures instantanées à côté de MongoDB.</span></p>
+        <p class="step-num small">04 · <span data-l="en">Final app</span><span data-l="fr" lang="fr">Application finale</span></p>
+        <a class="step-visual shot" href="img/apartment-final.webp" target="_blank" rel="noopener"><img src="img/apartment-final.webp" alt="List of maintenance requests in the app" width="900" height="596" loading="lazy"></a>
+        <p class="step-text"><span data-l="en">Add, edit and delete tenants and requests. Request titles are kept in Redis so the list loads fast.</span><span data-l="fr" lang="fr">On ajoute, modifie et supprime locataires et demandes. Les titres sont gardés dans Redis pour un affichage rapide.</span></p>
       </li>
     </ol>
+
+    <div class="embed">
+      <div class="embed-bar small"><span class="embed-url">apartment-maintenance-ezvj.onrender.com</span><a href="https://apartment-maintenance-ezvj.onrender.com/" target="_blank" rel="noopener"><span data-l="en">Open in new tab</span><span data-l="fr" lang="fr">Nouvel onglet</span></a></div>
+      <div class="embed-frame"><iframe src="https://apartment-maintenance-ezvj.onrender.com/" title="Apartment Maintenance System" loading="lazy"></iframe></div>
+    </div>
   </article>
 
   <article class="project" id="paapo">
