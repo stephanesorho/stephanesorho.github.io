@@ -92,7 +92,7 @@
       <p class="project-desc" data-l="en">A system that helps a building manager follow tenants’ repair requests: their priority, their progress and the contractor in charge. I designed its database three ways: relational (SQL), document (MongoDB) and in-memory (Redis).</p><p class="project-desc" data-l="fr" lang="fr">Un système qui aide un gestionnaire d’immeuble à suivre les demandes de réparation des locataires : leur priorité, leur avancement et le prestataire chargé des travaux. J’ai conçu sa base de données de trois façons : relationnelle (SQL), orientée documents (MongoDB) et en mémoire (Redis).</p>
       <p class="project-links small"><a href="https://apartment-maintenance-ezvj.onrender.com/" target="_blank" rel="noopener"><span data-l="en">Live site</span><span data-l="fr" lang="fr">Site live</span></a><a href="https://github.com/stephanesorho/PAptMaintenance" target="_blank" rel="noopener"><span data-l="en">Source code</span><span data-l="fr" lang="fr">Code source</span></a></p>
     </div>
-    <ol class="steps three" aria-label="Design process">
+    <ol class="steps tall" aria-label="Design process">
       <li class="step">
         <p class="step-num small">01 · <span data-l="en">Data model</span><span data-l="fr" lang="fr">Modèle de données</span></p>
         <a class="step-visual shot diagram" href="img/apartment-erd.svg" target="_blank" rel="noopener"><img src="img/apartment-erd.svg" alt="Relational diagram: each request belongs to one tenant, and a tenant has at most one request" width="650" height="272" loading="lazy"></a>
@@ -120,6 +120,11 @@
           <a href="img/apartment-tenants-mobile.webp" target="_blank" rel="noopener"><img src="img/apartment-tenants-mobile.webp" alt="Tenants list on a phone, shown as cards" width="390" height="600" loading="lazy"></a>
         </div>
         <p class="step-text"><span data-l="en">The building at a glance, and lists that turn into cards on a phone.</span><span data-l="fr" lang="fr">L’immeuble en un coup d’œil, et des listes qui deviennent des cartes sur téléphone.</span></p>
+      </li>
+      <li class="step">
+        <p class="step-num small">04 · <span data-l="en">Manager tools</span><span data-l="fr" lang="fr">Outils du gestionnaire</span></p>
+        <a class="step-visual shot" href="img/apartment-manager.webp" target="_blank" rel="noopener" style="background: #f3f4f6"><img src="img/apartment-manager.webp" alt="Signed in as the manager: a deleted tenant with an Undo button, and a request’s history from opened to completed" width="1080" height="699" loading="lazy" style="object-fit: contain; object-position: center"></a>
+        <p class="step-text"><span data-l="en">Signed in, the manager can undo a delete for 5 seconds and follow each request from opened to done.</span><span data-l="fr" lang="fr">Une fois connecté, le gestionnaire peut annuler une suppression pendant 5 secondes et suivre chaque demande, de l’ouverture à la fin.</span></p>
       </li>
     </ol>
 
