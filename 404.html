@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#5c645f">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Page not found – Stephane Sorho</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@300..700&family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<script>
+(function () {
+  var l = null;
+  try { l = localStorage.getItem('lang'); } catch (e) {}
+  if (l !== 'fr' && l !== 'en') l = (navigator.language || '').toLowerCase().indexOf('fr') === 0 ? 'fr' : 'en';
+  if (l === 'fr') { document.documentElement.classList.add('fr'); document.documentElement.lang = 'fr'; }
+})();
+</script>
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <div class="nav-inner">
+    <a class="nav-name" href="/">S. Sorho</a>
+    <ul class="nav-links"><li><a href="/" data-key="home"><span data-l="en">Home</span><span data-l="fr" lang="fr">Accueil</span></a></li><li><a href="/#experience" data-key="experience"><span data-l="en">Experience</span><span data-l="fr" lang="fr">Expérience</span></a></li><li><a href="/projects.html" data-key="projects"><span data-l="en">Work</span><span data-l="fr" lang="fr">Réalisations</span></a></li><li><a href="/#contact" data-key="contact"><span data-l="en">Contact</span><span data-l="fr" lang="fr">Contact</span></a></li></ul>
+    <div class="lang" role="group" aria-label="Language / Langue">
+      <button type="button" data-set="fr" aria-pressed="false">FR</button><span aria-hidden="true">/</span><button type="button" data-set="en" aria-pressed="true">EN</button>
+    </div>
+  </div>
+</nav><main>
+  <header class="page-head">
+    <h1><span data-l="en">Page not found</span><span data-l="fr" lang="fr">Page introuvable</span></h1>
+  </header>
+  <section class="not-found">
+    <p><span data-l="en">This page doesn’t exist or has moved.</span><span data-l="fr" lang="fr">Cette page n’existe pas ou a été déplacée.</span></p>
+    <p class="cta small"><a href="/"><span data-l="en">Back to home</span><span data-l="fr" lang="fr">Retour à l’accueil</span></a> &nbsp; <a href="/projects.html"><span data-l="en">View work</span><span data-l="fr" lang="fr">Voir les réalisations</span></a></p>
+  </section>
+</main><footer class="footer small"><span>© 2026</span><span>Abidjan, Côte d’Ivoire</span></footer>
+<script>
+(function () {
+  var root = document.documentElement;
+  var buttons = document.querySelectorAll('.lang button');
+  function apply(l) {
+    root.classList.toggle('fr', l === 'fr');
+    root.lang = l;
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.set === l)); });
+  }
+  apply(root.classList.contains('fr') ? 'fr' : 'en');
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      apply(b.dataset.set);
+      try { localStorage.setItem('lang', b.dataset.set); } catch (e) {}
+    });
+  });
+})();
+</script></body></html>
