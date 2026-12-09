@@ -49,7 +49,7 @@
 
   <article class="project" id="tennis-scoreboard">
     <div class="project-head">
-      <div><h2><span data-l="en">Tennis Scoreboard</span><span data-l="fr" lang="fr">Tableau de score de tennis</span></h2><p class="tags small">React · Node.js · Express · MongoDB · Bootstrap</p></div>
+      <div><h2><span data-l="en">Tennis Scoreboard</span><span data-l="fr" lang="fr">Tableau de score de tennis</span></h2><p class="tags small">React · Node.js · Express · MongoDB</p></div>
       <p class="project-desc" data-l="en">An app to keep the score of a tennis match point by point, on a phone or a computer. Tap the player who won the point, and it counts games, sets and tiebreaks. Made a mistake? Simply undo the last point in one tap.</p><p class="project-desc" data-l="fr" lang="fr">Une application pour suivre le score d’un match de tennis point par point, sur téléphone ou ordinateur. On touche le joueur qui gagne le point, et elle compte les jeux, les sets et les tie-breaks. Une erreur ? Il suffit d’annuler le dernier point d’un seul geste.</p>
       <p class="project-links small"><a href="https://tennis-score-app.onrender.com/" target="_blank" rel="noopener"><span data-l="en">Live site</span><span data-l="fr" lang="fr">Site live</span></a><a href="https://github.com/stephanesorho/tennis-score-app" target="_blank" rel="noopener"><span data-l="en">Source code</span><span data-l="fr" lang="fr">Code source</span></a></p>
     </div>
@@ -89,14 +89,14 @@
   <article class="project" id="apartment">
     <div class="project-head">
       <div><h2><span data-l="en">Apartment Maintenance System</span><span data-l="fr" lang="fr">Système de maintenance d’appartements</span></h2><p class="tags small">Node.js · Express · MongoDB · Redis · EJS</p></div>
-      <p class="project-desc" data-l="en">A system that helps a building manager follow tenants’ repair requests: their priority, their progress and the contractor in charge. I designed its database three ways: relational (SQLite), document (MongoDB) and in-memory (Redis).</p><p class="project-desc" data-l="fr" lang="fr">Un système qui aide un gestionnaire d’immeuble à suivre les demandes de réparation des locataires : leur priorité, leur avancement et le prestataire chargé des travaux. J’ai conçu sa base de données de trois façons : relationnelle (SQLite), orientée documents (MongoDB) et en mémoire (Redis).</p>
+      <p class="project-desc" data-l="en">A system that helps a building manager follow tenants’ repair requests: their priority, their progress and the contractor in charge. I designed its database three ways: relational (SQL), document (MongoDB) and in-memory (Redis).</p><p class="project-desc" data-l="fr" lang="fr">Un système qui aide un gestionnaire d’immeuble à suivre les demandes de réparation des locataires : leur priorité, leur avancement et le prestataire chargé des travaux. J’ai conçu sa base de données de trois façons : relationnelle (SQL), orientée documents (MongoDB) et en mémoire (Redis).</p>
       <p class="project-links small"><a href="https://apartment-maintenance-ezvj.onrender.com/" target="_blank" rel="noopener"><span data-l="en">Live site</span><span data-l="fr" lang="fr">Site live</span></a><a href="https://github.com/stephanesorho/PAptMaintenance" target="_blank" rel="noopener"><span data-l="en">Source code</span><span data-l="fr" lang="fr">Code source</span></a></p>
     </div>
     <ol class="steps two" aria-label="Design process">
       <li class="step">
         <p class="step-num small">01 · <span data-l="en">Data model</span><span data-l="fr" lang="fr">Modèle de données</span></p>
-        <a class="step-visual shot diagram" href="img/apartment-uml-erd.webp" target="_blank" rel="noopener"><img src="img/apartment-erd.webp" alt="Diagram of the data: tenants, requests and repairs" width="815" height="322" loading="lazy"></a>
-        <p class="step-text"><span data-l="en">A diagram of the data: each request links one tenant to one repair.</span><span data-l="fr" lang="fr">Un schéma des données : chaque demande relie un locataire à une réparation.</span></p>
+        <a class="step-visual shot diagram" href="img/apartment-erd.svg" target="_blank" rel="noopener"><img src="img/apartment-erd.svg" alt="Relational diagram: each request belongs to one tenant, and a tenant has at most one request" width="650" height="272" loading="lazy"></a>
+        <p class="step-text"><span data-l="en">The relational model: each request belongs to one tenant, and a tenant has one request at a time.</span><span data-l="fr" lang="fr">Le modèle relationnel : chaque demande appartient à un locataire, et un locataire a une seule demande à la fois.</span></p>
       </li>
       <li class="step">
         <p class="step-num small">02 · <span data-l="en">Database</span><span data-l="fr" lang="fr">Base de données</span></p>
