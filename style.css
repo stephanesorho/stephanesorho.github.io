@@ -783,3 +783,7 @@ main { max-width: 72rem; margin: 0 auto; }
 /* Menu text one step thinner */
 .nav-links a, .lang button { font-weight: 400; }
 .nav-links a[aria-current="page"], .nav-links a.is-active, .lang button[aria-pressed="true"] { font-weight: 600; }
+
+/* Footer text a little further in from the edges, more so on phones */
+.footer { padding-left: calc(var(--gutter) + .5rem); padding-right: calc(var(--gutter) + .5rem); }
+@media (max-width: 48rem) { .footer { padding-left: calc(var(--gutter) + 1rem); padding-right: calc(var(--gutter) + 1rem); } }
