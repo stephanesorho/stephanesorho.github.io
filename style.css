@@ -810,3 +810,10 @@ main { max-width: 72rem; margin: 0 auto; }
 /* Final designs: computer and phone shown whole, never cropped */
 .mockup img { object-fit: contain; object-position: center; padding: .4rem; }
 .shot.mockup:hover img { transform: scale(1.02); }
+
+/* Preview bar: shows the project name and opens the live site in a new tab */
+a.embed-bar { color: var(--ink); text-decoration: none; transition: background-color .15s ease; }
+a.embed-bar:hover, a.embed-bar:focus-visible { background: var(--hair); color: var(--ink); }
+.embed-name { min-width: 0; overflow-wrap: anywhere; font-weight: 600; }
+.embed-open { display: inline-block; margin-left: .4rem; color: var(--muted); transition: transform .15s ease; }
+a.embed-bar:hover .embed-open { transform: translate(2px, -2px); color: var(--ink); }
