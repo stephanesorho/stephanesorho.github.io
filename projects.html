@@ -73,10 +73,10 @@
       <li class="step">
         <p class="step-num small">04 · <span data-l="en">Final design</span><span data-l="fr" lang="fr">Design final</span></p>
         <div class="step-visual shot pair">
-          <a href="img/tennis-final-desktop.webp" target="_blank" rel="noopener"><img src="img/tennis-final-desktop.webp" alt="Scoreboard on a computer" width="900" height="562" loading="lazy"></a>
+          <a href="img/tennis-final-desktop.webp" target="_blank" rel="noopener"><img src="img/tennis-final-desktop.webp" alt="Scoreboard on a computer: Alcaraz against Sinner, with a ball showing who is serving" width="900" height="562" loading="lazy"></a>
           <a href="img/tennis-final-mobile.webp" target="_blank" rel="noopener"><img src="img/tennis-final-mobile.webp" alt="Scoreboard on a phone" width="390" height="600" loading="lazy"></a>
         </div>
-        <p class="step-text"><span data-l="en">Big +1 buttons, an undo button, and a layout that adapts to any screen.</span><span data-l="fr" lang="fr">Grands boutons +1, un bouton pour annuler, et une mise en page adaptée à tous les écrans.</span></p>
+        <p class="step-text"><span data-l="en">Big +1 buttons, a ball that shows who is serving, an undo button, and a layout that adapts to any screen.</span><span data-l="fr" lang="fr">Grands boutons +1, une balle qui indique qui sert, un bouton pour annuler, et une mise en page adaptée à tous les écrans.</span></p>
       </li>
     </ol>
 
@@ -92,7 +92,7 @@
       <p class="project-desc" data-l="en">A system that helps a building manager follow tenants’ repair requests: their priority, their progress and the contractor in charge. I designed its database three ways: relational (SQL), document (MongoDB) and in-memory (Redis).</p><p class="project-desc" data-l="fr" lang="fr">Un système qui aide un gestionnaire d’immeuble à suivre les demandes de réparation des locataires : leur priorité, leur avancement et le prestataire chargé des travaux. J’ai conçu sa base de données de trois façons : relationnelle (SQL), orientée documents (MongoDB) et en mémoire (Redis).</p>
       <p class="project-links small"><a href="https://apartment-maintenance-ezvj.onrender.com/" target="_blank" rel="noopener"><span data-l="en">Live site</span><span data-l="fr" lang="fr">Site live</span></a><a href="https://github.com/stephanesorho/PAptMaintenance" target="_blank" rel="noopener"><span data-l="en">Source code</span><span data-l="fr" lang="fr">Code source</span></a></p>
     </div>
-    <ol class="steps two" aria-label="Design process">
+    <ol class="steps three" aria-label="Design process">
       <li class="step">
         <p class="step-num small">01 · <span data-l="en">Data model</span><span data-l="fr" lang="fr">Modèle de données</span></p>
         <a class="step-visual shot diagram" href="img/apartment-erd.svg" target="_blank" rel="noopener"><img src="img/apartment-erd.svg" alt="Relational diagram: each request belongs to one tenant, and a tenant has at most one request" width="650" height="272" loading="lazy"></a>
@@ -101,16 +101,25 @@
       <li class="step">
         <p class="step-num small">02 · <span data-l="en">Database</span><span data-l="fr" lang="fr">Base de données</span></p>
         <pre class="step-visual code" aria-hidden="true">{
-  "name": "Gina Orp",
-  "apt_number": 267,
-  "email": "gorp@example.com",
-  "phone": "(212) 555-0123",
-  "request": { "title": "fix faucet" },
+  "user_id": 1,
+  "name": "Diane-marie Meads",
+  "apt_number": 247,
+  "phone": "(312) 555-0101",
+  "request": { "request_id": 1,
+               "title": "Clogged drain" },
   "maintenance": {
-    "priority": "low",
-    "status": "Pending" }
+    "priority": "high",
+    "status": "In-Progress" }
 }</pre>
         <p class="step-text"><span data-l="en">Each tenant is saved in the database as one document, linked to their request.</span><span data-l="fr" lang="fr">Chaque locataire est enregistré dans la base de données en un seul document, lié à sa demande.</span></p>
+      </li>
+      <li class="step">
+        <p class="step-num small">03 · <span data-l="en">Final design</span><span data-l="fr" lang="fr">Design final</span></p>
+        <div class="step-visual shot pair">
+          <a href="img/apartment-home.webp" target="_blank" rel="noopener"><img src="img/apartment-home.webp" alt="Home page: a building drawing next to the number of tenants, open requests and high-priority requests" width="608" height="520" loading="lazy" style="object-position: left top"></a>
+          <a href="img/apartment-tenants-mobile.webp" target="_blank" rel="noopener"><img src="img/apartment-tenants-mobile.webp" alt="Tenants list on a phone, shown as cards" width="390" height="600" loading="lazy"></a>
+        </div>
+        <p class="step-text"><span data-l="en">The building at a glance, and lists that turn into cards on a phone.</span><span data-l="fr" lang="fr">L’immeuble en un coup d’œil, et des listes qui deviennent des cartes sur téléphone.</span></p>
       </li>
     </ol>
 

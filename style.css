@@ -663,6 +663,8 @@ body, .hero-summary, .project-desc, .points, .skills dd, .school p, .step-text, 
 .steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .steps.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .steps.two .step-visual { height: 13rem; }
+.steps.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.steps.three .step-visual { height: 13rem; }
 
 /* ======== Fixed-width text (like Gmail's "Fixed width"), headers stay bold ======== */
 :root { --mono: "Inconsolata", Consolas, "Courier New", monospace; }
