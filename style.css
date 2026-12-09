@@ -813,6 +813,7 @@ main { max-width: 72rem; margin: 0 auto; }
 
 /* Preview bar: shows the project name and opens the live site in a new tab */
 a.embed-bar { color: var(--ink); text-decoration: none; transition: background-color .15s ease; }
+a.embed-bar:hover, a.embed-bar span { text-decoration: none; }
 a.embed-bar:hover, a.embed-bar:focus-visible { background: var(--hair); color: var(--ink); }
 .embed-name { min-width: 0; overflow-wrap: anywhere; font-weight: 600; }
 .embed-open { display: inline-block; margin-left: .4rem; color: var(--muted); transition: transform .15s ease; }
